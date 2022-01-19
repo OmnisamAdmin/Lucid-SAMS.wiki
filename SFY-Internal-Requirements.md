@@ -1,9 +1,7 @@
-# SFY Internal Requirements
-
-## Required Fields.
+# Required Fields.
 Below are some fields that we need to add to the School-App to satisfy the required fields from the SASAMS application
 
-### Adding School
+## Adding School
 - Official School Name
 - EMIS number
 - Provincial Department
@@ -49,7 +47,7 @@ these all include town/city and postal code fields
 - private bag
   - private bag number
 ___
-### Setup school
+## Setup school
 - type of school :: 
 ordinary school, ordinary school full service school, special school, ecd centre, exam centre, other institution,
 special care school, home schooling
@@ -64,12 +62,12 @@ special care school, home schooling
   - maximum periods per day
   - length of periods per minute
 ___
-### School Classes
+## School Classes
 - state or sgb class
 
 Could not find where we actually define a class as in room number, name or if it is a science lab.
 ___
-### Add Teacher/ Educator
+## Add Teacher/ Educator
 - home language
 - instruction language
 - initials
@@ -92,11 +90,11 @@ REQV 17
 - highest qualification type :: professional teaching qualification, post-professional teaching qualification, first academic qualification,
 post-graduate teaching qualification, professional certification, NQF level 1 to 5
 ___
-### Add Subject
+## Add Subject
 english description is our name
 - unique timetable key
 ___
-### Adding Parent Gaurdian
+## Adding Parent Gaurdian
  **Required fields**
 - initials
 - Home Langauge
@@ -109,7 +107,7 @@ ___
 - address
 ___
 
-### Adding Parent Student/Learner
+## Adding Parent Student/Learner
 
 **Required fields**
 - grade learner entered the school
@@ -133,4 +131,4 @@ other, friend, sibling, aunt, uncle, grandparent, foster parent, stepparent, fat
 - dexterity of student :: right handed, left handed, ambidextrous
 - does learner benefit from national nutritional program :: y,n,n/a
 ___
-## School-App to SASAMS Mapping
+# School-App to SASAMS Mapping
