@@ -132,3 +132,20 @@ other, friend, sibling, aunt, uncle, grandparent, foster parent, stepparent, fat
 - does learner benefit from national nutritional program :: y,n,n/a
 ___
 # School-App to SASAMS Mapping
+
+## School Mapping
+### SchoolApp -> SASAMS
+
+tbl_school -> General_Info 
+Need to look at the missing fields for school before mapping
+
+ -> Cycle_Info
+
+## Class Mapping
+
+tbl_classroom -> 
+
+
+tbl_person + tbl_role -> Educators
+
+tbl_person + tbl_role
