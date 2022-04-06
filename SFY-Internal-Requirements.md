@@ -1,7 +1,7 @@
 # Required Fields.
 Below are some fields that we need to add to the School-App to satisfy the required fields from the SASAMS application
 
-## Adding School
+## 1.1 Adding School
 - Official School Name
 - EMIS number
 - Provincial Department
@@ -46,8 +46,18 @@ these all include town/city and postal code fields
   - po box number
 - private bag
   - private bag number
+
+![image](https://user-images.githubusercontent.com/97236107/161928069-138301b6-7153-438b-ad3d-43ef453b4bc6.png)
+
+![image](https://user-images.githubusercontent.com/97236107/161928285-a2f103fc-b0eb-4890-bcab-89696e94255e.png)
+
+![image](https://user-images.githubusercontent.com/97236107/161928335-5a3082c5-d3d1-46cc-9eec-b89109774050.png)
+
+![image](https://user-images.githubusercontent.com/97236107/161928371-309a457c-c14a-403b-b725-b963367b983c.png)
+
+![image](https://user-images.githubusercontent.com/97236107/161928408-98c3b2fe-4ea7-45b4-bd70-3b4cd7a78d4d.png)
 ___
-## Setup school
+## 1.2 Setup school
 - type of school :: 
 ordinary school, ordinary school full service school, special school, ecd centre, exam centre, other institution,
 special care school, home schooling
@@ -62,10 +72,44 @@ special care school, home schooling
   - maximum periods per day
   - length of periods per minute
 ___
-## School Classes
+## 1.3 School Classes
 - state or sgb class
+- how many classes per grade
 
 Could not find where we actually define a class as in room number, name or if it is a science lab.
+___
+## 1.5 Maintain school subjects
+### Not Sure how we are going to do this from the school app.
+Very hard to explain but subjects are chosen from a master list and then added to the school that has been registered.
+
+### Selected Subjects
+
+![image](https://user-images.githubusercontent.com/97236107/161927582-ad0d763c-602b-45a0-a35a-97aa64222379.png)
+
+### List of Subjects to select from
+
+![image](https://user-images.githubusercontent.com/97236107/161927720-1c9ff3b9-eac9-4dda-88b1-31a260e6e8c8.png)
+
+___
+## 1.6 Setup Terms
+- School Terms
+ - from date, to date
+- Educator Terms
+ - from date, to date
+- Staff Terms
+ - from date, to date
+
+
+![image](https://user-images.githubusercontent.com/97236107/161927433-29b31145-1545-4170-a863-12588a7b4c90.png)
+___
+## 1.7 Setup School, Educator and Staff Terms Days
+## This is setting up days that the school has been closed or just registering events to the schools Terms
+- Date
+- Reason for school closing
+- school closed
+
+
+![image](https://user-images.githubusercontent.com/97236107/161927368-c98ca876-4754-44ba-ade6-cf2641d2ddc6.png)
 ___
 ## Add Teacher/ Educator
 - home language
