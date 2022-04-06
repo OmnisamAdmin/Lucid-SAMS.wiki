@@ -93,7 +93,13 @@ Very hard to explain but subjects are chosen from a master list and then added t
 ### List of Subjects to select from
 
 ![image](https://user-images.githubusercontent.com/97236107/161927720-1c9ff3b9-eac9-4dda-88b1-31a260e6e8c8.png)
+___
+## 1.5 Add Subject
+english description is our name
+- unique timetable key
 
+![image](https://user-images.githubusercontent.com/97236107/161987218-54898ef0-5167-4ca4-9ec1-ed62107466e0.png)
+___
 ___
 ## 1.6 Setup Terms
 - School Terms
@@ -107,7 +113,7 @@ ___
 ![image](https://user-images.githubusercontent.com/97236107/161927433-29b31145-1545-4170-a863-12588a7b4c90.png)
 ___
 ## 1.7 Setup School, Educator and Staff Terms Days
-## This is setting up days that the school has been closed or just registering events to the schools Terms
+### This is setting up days that the school has been closed or just registering events to the schools Terms
 - Date
 - Reason for school closing
 - school closed
@@ -139,10 +145,6 @@ REQV 17
 post-graduate teaching qualification, professional certification, NQF level 1 to 5
 
 ![image](https://user-images.githubusercontent.com/97236107/161930324-8a9ca046-c158-434b-b71b-223361f1e388.png)
-___
-## Add Subject
-english description is our name
-- unique timetable key
 ___
 ## 4.0 Adding Parent Gaurdian
  **Required fields**
