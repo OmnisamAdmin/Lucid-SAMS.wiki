@@ -144,7 +144,7 @@ ___
 english description is our name
 - unique timetable key
 ___
-## Adding Parent Gaurdian
+## 4.0 Adding Parent Gaurdian
  **Required fields**
 - initials
 - Home Langauge
@@ -155,9 +155,13 @@ ___
 
 **Not Required but prompts when not entered**
 - address
+
+### Parent
+
+![image](https://user-images.githubusercontent.com/97236107/161985963-189f1087-3208-4f2d-94de-dfbd5859c0d6.png)
 ___
 
-## Adding Parent Student/Learner
+## 4.0 Adding Parent Student/Learner
 
 **Required fields**
 - grade learner entered the school
@@ -180,6 +184,14 @@ other, friend, sibling, aunt, uncle, grandparent, foster parent, stepparent, fat
 - previous school
 - dexterity of student :: right handed, left handed, ambidextrous
 - does learner benefit from national nutritional program :: y,n,n/a
+
+### Learner
+
+![image](https://user-images.githubusercontent.com/97236107/161986403-2f6be08b-edb2-4923-8c7a-085d4ae1ecca.png)
+
+![image](https://user-images.githubusercontent.com/97236107/161986455-2d2587e1-4a6e-42d2-9fcc-f59b43770f3b.png)
+
+![image](https://user-images.githubusercontent.com/97236107/161986509-1a07f0ba-7b51-4bb5-93e3-e2a5afb5705d.png)
 ___
 # School-App to SASAMS Mapping
 
