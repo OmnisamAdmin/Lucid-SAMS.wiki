@@ -71,12 +71,16 @@ special care school, home schooling
   - number of days per cycle
   - maximum periods per day
   - length of periods per minute
+
+![image](https://user-images.githubusercontent.com/97236107/161928581-000b1adb-cbba-4ca4-b605-a7d9368822ae.png)
 ___
 ## 1.3 School Classes
 - state or sgb class
 - how many classes per grade
 
 Could not find where we actually define a class as in room number, name or if it is a science lab.
+
+![image](https://user-images.githubusercontent.com/97236107/161928695-e39a0f5d-ddd5-49ca-afe0-a527b3c39082.png)
 ___
 ## 1.5 Maintain school subjects
 ### Not Sure how we are going to do this from the school app.
@@ -111,7 +115,7 @@ ___
 
 ![image](https://user-images.githubusercontent.com/97236107/161927368-c98ca876-4754-44ba-ade6-cf2641d2ddc6.png)
 ___
-## Add Teacher/ Educator
+## 2.1 Add Teacher/ Educator
 - home language
 - instruction language
 - initials
@@ -133,6 +137,8 @@ guidance teacher, primary, secondary
 REQV 17
 - highest qualification type :: professional teaching qualification, post-professional teaching qualification, first academic qualification,
 post-graduate teaching qualification, professional certification, NQF level 1 to 5
+
+![image](https://user-images.githubusercontent.com/97236107/161930324-8a9ca046-c158-434b-b71b-223361f1e388.png)
 ___
 ## Add Subject
 english description is our name
