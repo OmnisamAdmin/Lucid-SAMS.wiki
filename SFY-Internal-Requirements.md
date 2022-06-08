@@ -118,7 +118,7 @@ ___
 - Reason for school closing
 - school closed
 
-![image](https://user-images.githubusercontent.com/97236107/172168048-cc77d709-9483-46e9-9d7a-ae616fcb1318.png)
+![image](https://user-images.githubusercontent.com/97236107/161927368-c98ca876-4754-44ba-ade6-cf2641d2ddc6.png)
 ___
 ## 1.9 Bus routes
 ### Adding bus routes for school
@@ -128,8 +128,7 @@ ___
 - bus name
 - responsible
 
-![image](https://user-images.githubusercontent.com/97236107/172167443-79646416-e7c4-4c6c-b853-dd3c24d6aba5.png)
-![image](https://user-images.githubusercontent.com/97236107/161927368-c98ca876-4754-44ba-ade6-cf2641d2ddc6.png)
+![image](https://user-images.githubusercontent.com/97236107/172168048-cc77d709-9483-46e9-9d7a-ae616fcb1318.png)
 ___
 ## 1.10 Bus tickets
 ### Adding bus routes for school
@@ -155,6 +154,7 @@ ___
 
 - Reason for school closing
 - school closed
+
 ![image](https://user-images.githubusercontent.com/97236107/172167519-6a11a47f-9f50-4892-9d9b-c99690949ee7.png)
 ___
 ## 1.12 School Hostels
@@ -163,6 +163,7 @@ ___
 - contact person
 - address
 - telephone
+
 ![image](https://user-images.githubusercontent.com/97236107/172168893-f6c307a3-bf88-4190-86c4-df110813598b.png)
 ___
 ## 1.13 Extra murals need to do wiki still
@@ -173,6 +174,7 @@ ___
 - principal
 - address
 - telephone
+
 ![image](https://user-images.githubusercontent.com/97236107/172172526-e3e6d11a-8f7f-4b08-afac-12847fd60d9d.png)
 ___
 ## 1.15 School Year Planner
@@ -183,11 +185,13 @@ ___
 - description
 - compulsory :: yes, no
 - category :: general calendar, both calendars, educator calendar
+
 ![image](https://user-images.githubusercontent.com/97236107/172173036-2d426c73-f104-4ae4-8bc8-6c58008b2a1c.png)
 ___
 ## 1.17 Religions
 ### Adding religions for school
 - description
+
 ![image](https://user-images.githubusercontent.com/97236107/172169232-647590d6-0757-45b6-bb3d-02d697e20157.png)
 ___
 
