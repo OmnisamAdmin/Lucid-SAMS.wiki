@@ -166,7 +166,17 @@ ___
 
 ![image](https://user-images.githubusercontent.com/97236107/172168893-f6c307a3-bf88-4190-86c4-df110813598b.png)
 ___
-## 1.13 Extra murals need to do wiki still
+## 1.13 Extra murals
+### This is the same for 1.13.3 and 1.13.4 
+
+- name
+- name (afrikaans)
+- picture
+- selected by school checkbox
+
+![image](https://user-images.githubusercontent.com/97236107/172613031-ae8321a5-59cf-49d0-94b8-787a6dba9aa8.png)
+
+extra murals submodules broken.
 ___
 ## 1.14 Feeder schools
 ### Adding feeder schools
